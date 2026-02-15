@@ -1,0 +1,2 @@
+INSERT INTO users (employee_id, full_name, phone, password, role, status) 
+VALUES ('ADMIN001', 'مدير النظام', '0912345678', '$2y$10$YourHashedPassword', 'admin', 'active');
